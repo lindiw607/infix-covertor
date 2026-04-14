@@ -1,0 +1,27 @@
+INFIX TO POSTFIX
+
+1. Start
+2. Initialize empty stack
+3. Initialize empty output string
+4. Scan expression from left to right
+5. If operand → add to output
+6. If '(' → push to stack
+7. If ')' → pop until '(' is found
+8. If operator:
+   - While precedence(top) >= precedence(current)
+     pop from stack to output
+   - Push operator to stack
+9. Pop remaining operators from stack
+10. Output postfix expression
+11. End
+
+
+INFIX TO PREFIX
+
+1. Start
+2. Reverse the infix expression
+3. Replace '(' with ')' and vice versa
+4. Convert to postfix
+5. Reverse postfix result
+6. Output prefix expression
+7. End
